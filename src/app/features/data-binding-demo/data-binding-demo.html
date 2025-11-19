@@ -1,0 +1,15 @@
+<p>data-binding-demo works!</p>
+
+<!-- Interpolation -->
+<h2>{{ title }}</h2>
+
+<!-- Property Binding -->
+<img [src]="imageUrl" alt="Angular Logo" width="120" />
+
+<!-- Event Binding -->
+<button (click)="incrementClick()">Click Me</button>
+<p>You clicked {{ clickCount }} times</p>
+
+<!-- Two-Way Binding -->
+<input [(ngModel)]="userInput" placeholder="Try two way data-binding..." />
+<p>You typed: {{ userInput }}</p>
